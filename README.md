@@ -23,7 +23,7 @@ A professional full-stack web application that analyzes PDF documents against us
 - **Axios** - HTTP client for LLM API calls
 
 ### Frontend
-- **React 18** - UI framework with hooks
+- **React 22** - UI framework with hooks
 - **Vite** - Build tool and dev server
 - **Axios** - API client with interceptors
 - **CSS3** - Modern responsive design
@@ -35,7 +35,7 @@ A professional full-stack web application that analyzes PDF documents against us
 ## 📦 Installation
 
 ### Prerequisites
-- Node.js 18.0.0 or higher
+- Node.js 22.0.0 or higher
 - LLM API key (Groq or google)
 
 ### Quick Setup
