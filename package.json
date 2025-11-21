@@ -1,0 +1,30 @@
+{
+  "name": "pdf-rule-checker",
+  "version": "1.0.0",
+  "description": "Full-stack PDF rule checking application with LLM integration",
+  "type": "module",
+  "scripts": {
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "build:frontend": "cd frontend && npm run build",
+    "start:backend": "cd backend && npm start",
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "setup": "chmod +x scripts/setup.sh && ./scripts/setup.sh",
+    "deploy": "chmod +x scripts/deploy.sh && ./scripts/deploy.sh",
+    "test:backend": "cd backend && npm test",
+    "lint:frontend": "cd frontend && npm run lint"
+  },
+  "keywords": [
+    "pdf",
+    "llm",
+    "rule-checking",
+    "fullstack",
+    "ai",
+    "document-analysis"
+  ],
+  "author": "Senior Full Stack Developer",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
